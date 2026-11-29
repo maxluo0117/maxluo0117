@@ -40,6 +40,11 @@ I received my bachelor's degree from the
   Linyan Luo and Tsutomu Suzuki，  
   「Shared Mechanisms of High Accessibility and Economic Activity for Low Carbon Outcomes Across Cities with Diverse Physical Environments and Urban Forms」  
   第35回 地理情報システム学会 学術研究発表大会(GISA)およびInternational Association of Geo-informatics (IAG'i) 2026，東京科学大学大岡山キャンパス，2026年11月1日
+
+- **Domestic Conference Poster Presentation & 優秀共同研究発表賞**  
+  Linyan Luo and Tsutomu Suzuki，  
+  「Shared Mechanisms and Tailored Interventions for Economic Activity–Carbon Co-benefits」  
+  the Annual Meeting of the Center of Spatial Information Science, University of Tokyo 2026 (CSIS DAYS 2026)，東京大学柏キャンパス，2026年11月13日
   
 
 ### 2025
