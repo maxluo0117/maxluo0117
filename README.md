@@ -6,7 +6,7 @@ Degree Program of Systems and Information Engineering,
 University of Tsukuba, Ibaraki-ken, JP.
 
 I received my bachelor's degree from the  
-[School of Geographical Sciences, Southwest University](http://geography.swu.edu.cn/). Chongqing, CN.
+[School of Geographical Sciences, Southwest University](http://geography.swu.edu.cn/), Beibei district, Chongqing, CN.
 
 ---
 
